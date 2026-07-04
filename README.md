@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Om Mahato 👋
+# Hi there, I'm Om Kumar 👋
 
 ### Full-Stack Developer · B.Tech CSE · Narula Institute of Technology, Kolkata
 
@@ -84,19 +84,6 @@ I'm a **third-year Computer Science student** at Narula Institute of Technology,
 - **Stack:** React · Vite · GSAP · Three.js · Tailwind CSS
 - 🔗 [Live Demo](https://my-portfolio-om-kumar-92.vercel.app/) · [GitHub](https://github.com/ommahato264-rgb/my-portfolio)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Om's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ommahato264-rgb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b6b&icon_color=a855f7&text_color=c9d1d9)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ommahato264-rgb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff6b6b&text_color=c9d1d9)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ommahato264-rgb&theme=tokyonight&hide_border=true&background=0d1117&stroke=ff6b6b&ring=a855f7&fire=ff6b6b&currStreakLabel=c9d1d9)
-
-</div>
 
 ---
 
